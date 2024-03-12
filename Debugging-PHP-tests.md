@@ -7,7 +7,7 @@ To debug PHP tests in Ubuntu (assuming PHP 8.2 is the default) with Visual Studi
    sudo pecl install xdebug
    ```
 
-2. Enable XDebug:
+2. Enable Xdebug:
 
    ```sh
    php --ini # verify the INI file location

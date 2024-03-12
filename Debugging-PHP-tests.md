@@ -12,7 +12,7 @@ To debug PHP tests in Ubuntu (assuming PHP 8.2 is the default) with Visual Studi
    ```sh
    php --ini # verify the INI file location
    sudo su
-   echo "zend_extension=/usr/lib/php/20220829/xdebug.so" >> /etc/php/8.2/cli/conf.d/99-xdebug.ini
+   echo 'zend_extension=/usr/lib/php/20220829/xdebug.so' >> /etc/php/8.2/cli/conf.d/99-xdebug.ini
    ```
 
 3. Verify that it is enabled:

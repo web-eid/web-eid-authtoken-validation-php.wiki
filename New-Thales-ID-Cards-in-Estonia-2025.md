@@ -4,4 +4,4 @@ To support Thales test ID-cards in an application that uses ID-card authenticati
 
 In the Web eID PHP example application, CA certificates are [loaded from `*.der.cer` files](https://github.com/web-eid/web-eid-authtoken-validation-php/blob/main/example/src/Auth.php#L49) located in the `certificates` subdirectory of the example. If your application loads certificates differently, make sure to include the certificate accordingly.
 
-All trusted certificates, including the new one loaded from `TestESTEID2025.crt`, must be provided as arguments to [`AuthTokenValidatorBuilder().withTrustedCertificateAuthorities()`](https://github.com/web-eid/web-eid-authtoken-validation-php/blob/main/example/src/Auth.php#L67).
+All trusted certificates, including the new one loaded from `TestESTEID2025.crt`, must be provided as arguments to [`AuthTokenValidatorBuilder().withTrustedCertificateAuthorities()`](https://github.com/web-eid/web-eid-authtoken-validation-php/tree/main?tab=readme-ov-file#4-configure-the-authentication-token-validator).

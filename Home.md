@@ -1,1 +1,2 @@
+- [New Thales ID Cards in Estonia (2025)](New-Thales-ID-Cards-in-Estonia-2025)
 - [Debugging PHP tests](Debugging-PHP-tests)

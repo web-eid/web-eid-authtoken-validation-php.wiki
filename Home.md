@@ -1,1 +1,1 @@
-Welcome to the web-eid-authtoken-validation-php wiki!
+- [Debugging PHP tests](Debugging-PHP-tests)
